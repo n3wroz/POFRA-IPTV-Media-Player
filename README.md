@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/n3wroz-interactive-logo.png" alt="N3WROZ Interactive" width="180">
+<img src="assets/pofra-logo.png" alt="POFRA IPTV Media Player" width="180">
 
 # POFRA IPTV Media Player
 
@@ -16,8 +16,6 @@ A media player for user-selected local media and user-provided media links or M3
 
 ---
 
-![POFRA IPTV Media Player promotional banner](assets/pofra/pofra-promo-banner.png)
-
 ## Overview
 
 POFRA IPTV Media Player is designed to play media that users choose themselves: files stored on their devices, direct media links, and M3U/M3U8 playlists supplied by the user.
@@ -25,7 +23,6 @@ POFRA IPTV Media Player is designed to play media that users choose themselves: 
 POFRA does **not** provide TV channels, movies, series, live streams, subscriptions, playlists, or a content catalogue. Users are responsible for the sources they add and for having the necessary rights to access and play that content.
 
 ## Features
-
 - Local media playback from files selected by the user
 - User-provided media URLs and M3U/M3U8 playlists
 - Playback powered by AndroidX Media3 / ExoPlayer, including HLS support
@@ -111,13 +108,18 @@ This repository contains the Android Studio project source, Gradle configuration
 
 ## Releases
 
-Installable APK files should be published separately in the repository's **Releases** section, not committed to the source-code tree. Release notes should identify the version, version code, and notable changes.
+**Latest release: v1.0.3** (version code 3)
+
+[Download POFRA IPTV Media Player v1.0.3](https://github.com/n3wroz/POFRA-IPTV-Media-Player/releases/tag/v1.0.3)
+
+[View all releases](https://github.com/n3wroz/POFRA-IPTV-Media-Player/releases)
 
 ---
 
 <div align="center">
 
-**N3WROZ Interactive**  
+**N3WROZ Interactive**
+
 *Ideas into Interactive Experiences.*
 
 </div>
