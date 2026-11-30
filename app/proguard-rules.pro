@@ -1,0 +1,3 @@
+-keep class androidx.room.** { *; }
+-keep class androidx.sqlite.** { *; }
+-keep class androidx.work.** { *; }

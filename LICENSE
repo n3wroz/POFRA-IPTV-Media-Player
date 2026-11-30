@@ -1,0 +1,30 @@
+POFRA SOURCE-AVAILABLE LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 N3WROZ Interactive (independent developer brand)
+N3WROZ Interactive is a personal developer brand, not a separate registered company.
+Contact: n3wroz.dev@gmail.com
+
+1. OWNERSHIP
+The original source code, application structure, original designs, and other materials identified as POFRA-owned in this repository are protected by copyright and other applicable intellectual-property laws. All rights not expressly granted below are reserved by the copyright holder.
+
+2. LIMITED PERMISSION
+You may view and inspect the publicly available source code. You may download or clone a copy solely for personal evaluation and may compile and run an unmodified copy for private, non-commercial evaluation. This limited permission is non-exclusive, non-transferable, revocable, and does not grant ownership of the software.
+
+3. RESTRICTIONS
+Without prior written permission from N3WROZ Interactive, you may not:
+- modify, adapt, translate, patch, or create derivative works from the POFRA-owned source code or assets;
+- copy or incorporate the source code or any substantial part of it into another application, product, or service, except for the single working copy needed for the private evaluation expressly permitted in Section 2;
+- publish, redistribute, sublicense, sell, rent, commercially exploit, or provide copies of the source code or application to others;
+- remove or alter copyright, trademark, attribution, or proprietary notices;
+- use POFRA names, logos, or branding in a way that suggests endorsement, affiliation, or authorization.
+
+4. WRITTEN PERMISSION
+Any permission for modification, redistribution, public deployment, integration into another product, or commercial use must be obtained in writing from the copyright holder before that activity begins. A public GitHub repository, the ability to view or fork repository contents, or the availability of a downloadable ZIP does not by itself grant those permissions.
+
+5. THIRD-PARTY MATERIALS
+This license applies only to original materials owned by N3WROZ Interactive and identified as such. Third-party libraries, SDKs, trademarks, logos, media, fonts, and other assets remain subject to their own licenses, terms, and rights. See THIRD_PARTY_NOTICES.md. Nothing in this license grants rights to third-party material.
+
+6. DISCLAIMER
+The POFRA-owned materials are provided "AS IS", without warranties of any kind, to the maximum extent permitted by applicable law. Nothing in this license excludes rights or remedies that cannot legally be excluded.
+
+For written permission or licensing enquiries: n3wroz.dev@gmail.com

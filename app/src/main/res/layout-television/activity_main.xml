@@ -1,0 +1,496 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mainScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#15111D"
+    android:fillViewport="true"
+    android:focusable="false"
+    android:descendantFocusability="afterDescendants">
+
+    <LinearLayout
+        android:id="@+id/mainContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="36dp">
+
+        <LinearLayout
+            android:id="@+id/headerLayout"
+            android:layout_width="match_parent"
+            android:layout_height="104dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="8dp">
+
+            <ImageButton
+                android:id="@+id/menuButton"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Menü"
+                android:src="@android:drawable/ic_menu_sort_by_size"
+                app:tint="#FFFFFF"
+            android:focusable="true"
+            android:foreground="@drawable/tv_focus_ring" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/logoText"
+                    android:layout_width="76dp"
+                    android:layout_height="76dp"
+                    android:src="@drawable/pofra_mark"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="POFRA Logo" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/appTitleText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="POFRA"
+                        android:textColor="#FFFFFF"
+                        android:textSize="28sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/appSubtitleText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:letterSpacing="0.12"
+                        android:text="YOUR MEDIA, YOUR WAY"
+                        android:textColor="#A99BB9"
+                        android:textSize="16sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageButton
+                    android:id="@+id/connectButton"
+                    android:layout_width="44dp"
+                    android:layout_height="40dp"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="Chromecast ve POFRA Connect"
+                    android:padding="9dp"
+                    android:src="@drawable/ic_cast_pofra"
+                    app:tint="#D1B5FF"
+                    android:focusable="true"
+                    android:foreground="@drawable/tv_focus_ring" />
+
+                <TextView
+                    android:id="@+id/languageButton"
+                    android:layout_width="48dp"
+                    android:layout_height="34dp"
+                    android:gravity="center"
+                    android:text="TR"
+                    android:textColor="#D1B5FF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:focusable="true"
+                    android:foreground="@drawable/tv_focus_ring" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <androidx.media3.ui.PlayerView
+            android:id="@+id/playerView"
+            android:layout_width="match_parent"
+            android:layout_height="360dp"
+            android:layout_marginStart="-8dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginEnd="-8dp"
+            android:background="@drawable/bg_panel"
+            app:use_controller="false" />
+
+        <!-- Yeni harici oynatıcı kontrol paneli -->
+        <LinearLayout
+            android:id="@+id/externalPlayerControls"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="-8dp"
+            android:layout_marginEnd="-8dp"
+            android:padding="10dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_panel">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="154dp"
+                    android:layout_height="66dp"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:background="@drawable/bg_player_control"
+                    android:paddingStart="3dp"
+                    android:paddingEnd="3dp">
+
+                    <ImageButton
+                        android:id="@+id/muteButton"
+                        android:layout_width="58dp"
+                        android:layout_height="58dp"
+                        android:background="@android:color/transparent"
+                        android:contentDescription="Sesi aç veya kapat"
+                        android:src="@drawable/ic_player_volume"
+                        android:padding="8dp"
+                        app:tint="#FFFFFF"
+                        android:focusable="true"
+                        android:foreground="@drawable/tv_focus_ring" />
+
+                    <SeekBar
+                        android:id="@+id/volumeSeekBar"
+                        android:layout_width="104dp"
+                        android:layout_height="64dp"
+                        android:max="100"
+                        android:progress="100"
+                        android:progressTint="#A879E0"
+                        android:progressBackgroundTint="#887D98"
+                        android:thumbTint="#FFFFFF"
+                        android:focusable="true" />
+                </LinearLayout>
+
+                <ImageButton
+                    android:id="@+id/rootRewButton"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginEnd="2dp"
+                    android:background="@drawable/bg_player_control"
+                    android:padding="9dp"
+                    android:contentDescription="10 saniye geri"
+                    android:src="@drawable/ic_player_rewind"
+                    app:tint="#FFFFFF"
+                    android:focusable="true"
+                    android:foreground="@drawable/tv_focus_ring" />
+
+                <ImageButton
+                    android:id="@+id/rootPlayButton"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginEnd="2dp"
+                    android:background="@drawable/bg_player_control"
+                    android:padding="9dp"
+                    android:contentDescription="Oynat"
+                    android:src="@drawable/ic_player_play"
+                    app:tint="#FFFFFF"
+                    android:focusable="true"
+                    android:foreground="@drawable/tv_focus_ring" />
+
+                <ImageButton
+                    android:id="@+id/rootPauseButton"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginEnd="2dp"
+                    android:background="@drawable/bg_player_control"
+                    android:padding="9dp"
+                    android:contentDescription="Duraklat"
+                    android:src="@drawable/ic_player_pause"
+                    app:tint="#FFFFFF"
+                    android:focusable="true"
+                    android:foreground="@drawable/tv_focus_ring" />
+
+                <ImageButton
+                    android:id="@+id/rootFfwdButton"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginEnd="2dp"
+                    android:background="@drawable/bg_player_control"
+                    android:padding="9dp"
+                    android:contentDescription="10 saniye ileri"
+                    android:src="@drawable/ic_player_forward"
+                    app:tint="#FFFFFF"
+                    android:focusable="true"
+                    android:foreground="@drawable/tv_focus_ring" />
+
+                <ImageButton
+                    android:id="@+id/fullscreenButton"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:layout_marginStart="2dp"
+                    android:layout_marginEnd="2dp"
+                    android:background="@drawable/bg_player_control"
+                    android:padding="9dp"
+                    android:contentDescription="Tam ekran"
+                    android:src="@drawable/ic_player_fullscreen"
+                    app:tint="#FFFFFF"
+                    android:focusable="true"
+                    android:foreground="@drawable/tv_focus_ring" />
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/mediaSectionTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Medya / IPTV"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/addPlaylistButton"
+                android:layout_width="104dp"
+                android:layout_height="48dp"
+                android:background="@drawable/bg_button_secondary"
+                android:backgroundTint="@null"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:minHeight="0dp"
+                android:text="Ekle"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:focusable="true"
+                android:foreground="@drawable/tv_focus_ring" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/mediaUrlInput"
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_input"
+            android:hint="Medya veya M3U / M3U8 bağlantısını girin"
+            android:inputType="textUri"
+            android:padding="18dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#A99FB3"
+            android:textSize="17sp"
+            android:focusable="true"
+            android:foreground="@drawable/tv_focus_ring" />
+
+        <Button
+            android:id="@+id/playButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_button"
+            android:backgroundTint="@null"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minHeight="0dp"
+            android:text="Aç / Oynat"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:focusable="true"
+            android:foreground="@drawable/tv_focus_ring" />
+
+        <!-- Additional banner placement: between Open / Play and Select File / List. Mobile only; Android TV keeps mobile ads disabled.
+             Hidden on TV and until an ad has successfully loaded. -->
+        <FrameLayout
+            android:id="@+id/playerAreaBannerContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="4dp"
+            android:layout_gravity="center_horizontal"
+            android:foregroundGravity="center"
+            android:visibility="gone" />
+
+
+
+        <Button
+            android:id="@+id/selectMediaButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_button_secondary"
+            android:backgroundTint="@null"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minHeight="0dp"
+            android:text="Dosya / Liste Seç"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:focusable="true"
+            android:foreground="@drawable/tv_focus_ring" />
+
+        <TextView
+            android:id="@+id/supportedFormatsText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="MP4 · MKV · AVI · MOV · FLV · MPG · MPEG · TS · M3U · M3U8"
+            android:textColor="#A99FB3"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/savedPlaylistsButton"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_button_secondary"
+            android:backgroundTint="@null"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minHeight="0dp"
+            android:text="Listelerim"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:focusable="true"
+            android:foreground="@drawable/tv_focus_ring" />
+
+        <TextView
+            android:id="@+id/nowPlayingSectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="Şimdi Oynatılıyor"
+            android:textColor="#FFFFFF"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/nowPlayingText"
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_panel"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:text="Henüz medya seçilmedi"
+            android:textColor="#D1B5FF"
+            android:textSize="17sp" />
+
+        <TextView
+            android:id="@+id/mediaListSectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Medya ve Kanal Listesi"
+            android:textColor="#FFFFFF"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/searchInput"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_input"
+            android:hint="Listede ara..."
+            android:padding="18dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#A99FB3"
+            android:textSize="17sp"
+            android:focusable="true"
+            android:foreground="@drawable/tv_focus_ring" />
+
+        <ListView
+            android:id="@+id/mediaListView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_panel"
+            android:divider="#44394F"
+            android:dividerHeight="1dp"
+            android:nestedScrollingEnabled="false"
+            android:scrollbars="none"
+            android:focusable="true"
+            android:focusableInTouchMode="false"
+            android:descendantFocusability="afterDescendants" />
+
+        <TextView
+            android:id="@+id/favoritesSectionTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Favoriler"
+            android:textColor="#FFFFFF"
+            android:textSize="23sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/favoritesEmptyText"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_panel"
+            android:gravity="center_vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="Henüz favori kanalınız yok"
+            android:textColor="#A99BB9"
+            android:textSize="16sp"
+            android:visibility="visible" />
+
+        <ListView
+            android:id="@+id/favoritesListView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_panel"
+            android:divider="#44394F"
+            android:dividerHeight="1dp"
+            android:nestedScrollingEnabled="false"
+            android:scrollbars="none"
+            android:focusable="true"
+            android:focusableInTouchMode="false"
+            android:descendantFocusability="afterDescendants" />
+
+        <FrameLayout
+            android:id="@+id/adContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:layout_gravity="center_horizontal"
+            android:foregroundGravity="center"
+            android:visibility="gone" />
+
+        <!-- Reserved TV placement. It stays hidden until a TV-compatible ad provider is integrated. -->
+        <FrameLayout
+            android:id="@+id/tvAdContainer"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="24dp"
+            android:visibility="gone"
+            android:contentDescription="TV advertising placement reserved for future integration" />
+
+        <TextView
+            android:id="@+id/footerText"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:gravity="center"
+            android:text="Copyright by © N3WROZ"
+            android:textColor="#887D98"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+</ScrollView>

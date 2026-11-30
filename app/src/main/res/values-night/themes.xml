@@ -1,0 +1,11 @@
+
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Pofra" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#15111D</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#15111D</item>
+        <item name="android:statusBarColor">#15111D</item>
+    </style>
+
+</resources>

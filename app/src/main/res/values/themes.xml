@@ -1,0 +1,17 @@
+
+<resources>
+
+    <style name="Base.Theme.Pofra" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">#15111D</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#15111D</item>
+        <item name="android:statusBarColor">#15111D</item>
+    </style>
+
+    <style name="Theme.Pofra" parent="Base.Theme.Pofra">
+        <item name="windowSplashScreenBackground">#15111D</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/pofra_mark</item>
+        <item name="postSplashScreenTheme">@style/Base.Theme.Pofra</item>
+    </style>
+
+</resources>
